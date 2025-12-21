@@ -1,0 +1,3 @@
+This is my first test document.
+It explains that the project is about building an offline AI.
+The AI should answer questions based only on the text I provide.
